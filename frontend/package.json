@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
-    "@hookform/resolvers": "^7.0.24",
+    "@hookform/resolvers": "^7.0.29",
     "@tanstack/react-table": "^9.3.1",
     "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-process": "^2.4.0",
